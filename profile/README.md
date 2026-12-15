@@ -5,7 +5,8 @@
 <h1 align="center">Social Production</h1>
 
 <p align="center">
-  A peer-to-peer network for organizing real work together: projects, events, services and mutual aid, decided by the people doing them.
+  <b>Organise useful work together, for use rather than sale.</b><br>
+  A peer-to-peer network for projects, events, services and mutual aid, decided by the people doing them.
 </p>
 
 <p align="center">
@@ -19,28 +20,59 @@
 
 Social Production helps people find each other and coordinate collective activity outside the logic of markets, wages and private profit. It runs on [Holochain](https://www.holochain.org/): there is no central database and no admin keys. Each person's own device holds their account, and the network starts from one seed node and grows into a network of desktops, small servers and phones.
 
-The peer-to-peer version is live as a **test network**. Data may still be reset while the network's rules change.
+The test network is live; its data is reset before launch.
 
-## What you can do today
+## How it works
 
-- **Projects and services.** Start production, organisation and software projects, and collective services. Everything starts as a proposal and moves through phases (proposal, plan, activity, close) by member votes.
-- **Events and meetups.** Public events, or private ones for invitees or a private community, run together or by their organizers.
-- **Plans and activities.** Propose plans, review them against shared values, then schedule activities with roles people can take.
-- **Channels and communities.** Topic channels and public or private communities, each with its own picture, settings and votes.
-- **Requests and posts.** Ask for help or share news, with comments, likes, shares and quote posts.
-- **Chat and calls.** Direct and group chats, a chat for every project and event, and voice calls.
-- **Map and Region.** Find activity near you, with times in your own time zone.
-- **Fair voting.** Votes stay with real people: suspected bots go to a public review, and a moderator board looks after the platform.
-- **Your account, your keys.** A 24-word recovery phrase is your account (passkeys are an optional shortcut). Use it in the browser, or move it to the desktop app, which keeps your data on your own computer and can help run the network.
+One project, start to finish: a community kitchen at Footscray Market. On a phone the row scrolls
+sideways.
 
-It works in any browser, installs as an app on phones (PWA), and has a desktop app for Linux, macOS and Windows. English and Russian.
+<table>
+  <tr>
+    <td align="center" width="20%"><img src="https://raw.githubusercontent.com/social-production/app/main/docs/screenshots/walkthrough/1-propose.png" width="170" alt="The kitchen's proposal: what it is and who has joined"></td>
+    <td align="center" width="20%"><img src="https://raw.githubusercontent.com/social-production/app/main/docs/screenshots/walkthrough/2-decide.png" width="170" alt="Two values, each rated from 1 to 10 by every member"></td>
+    <td align="center" width="20%"><img src="https://raw.githubusercontent.com/social-production/app/main/docs/screenshots/walkthrough/3-plan.png" width="170" alt="A production plan waiting for members to assess it"></td>
+    <td align="center" width="20%"><img src="https://raw.githubusercontent.com/social-production/app/main/docs/screenshots/walkthrough/4-do.png" width="170" alt="Sessions on the calendar, each with roles to take"></td>
+    <td align="center" width="20%"><img src="https://raw.githubusercontent.com/social-production/app/main/docs/screenshots/walkthrough/5-share.png" width="170" alt="A confirmed batch of meals and the list of who'd like one"></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>1. Propose</b><br>Anyone proposes what's needed. People join and support it.</td>
+    <td valign="top"><b>2. Decide</b><br>Members name the values it should serve and rate how much each matters.</td>
+    <td valign="top"><b>3. Plan</b><br>Plans are proposed and voted on against those values.</td>
+    <td valign="top"><b>4. Do the work</b><br>Sessions go on the calendar; people take the roles they need.</td>
+    <td valign="top"><b>5. Share what's made</b><br>Members confirm each batch, then share it by the plan's rule.</td>
+  </tr>
+</table>
+
+## What you can do
+
+- **Projects, services, events and meetups.** Everything starts as a proposal and moves through
+  its phases by member votes. Anyone can send a service a request.
+- **Share what's made.** Batches are confirmed by vote, then handed out by lottery, first come,
+  equal shares, open commons or delivery to another project.
+- **Hold things in common.** The Commons: holding bodies keep shared tools, gear and funds and
+  lend them out, with borrowing, returns and donations on the record.
+- **Talk.** Project chats, direct and group messages with photos, files and voice calls,
+  comments and threads, notifications and push.
+- **Govern the network.** Channels and communities (public or private), elected moderators,
+  bot reviews decided by members, and the network's own software changed by vote.
+- **Find things nearby.** A map of projects, events and requests, in your own time zone.
+- **Your account, your keys.** A 24-word recovery phrase is your account. Link more devices by
+  QR code or three words.
+
+It works in any browser and installs on phones, with a desktop app for Windows, macOS and Linux
+and Android and iPhone apps on the way. English and Russian.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/social-production/app/main/docs/screenshots/desktop.png" width="820" alt="The desktop layout: channels on the left, the feed in the middle">
+</p>
 
 ## Repositories
 
 | Repo | What it is |
 |---|---|
 | [`app`](https://github.com/social-production/app) | **The platform.** Holochain DNAs and zomes (Rust), the seed node and gateway, the SvelteKit app and the Tauri desktop app. Start here. |
-| [`assets`](https://github.com/social-production/assets) | Logos, app icons and shared images |
+| [`assets`](https://github.com/social-production/assets) | Logos and app icons (the current ones also live in `app`) |
 | [`web`](https://github.com/social-production/web) | The first prototype's SvelteKit frontend (FastAPI era). Kept as the design reference while `app` reaches parity. |
 | [`web-backend`](https://github.com/social-production/web-backend) | The first prototype's FastAPI backend. Retired. |
 
@@ -62,11 +94,13 @@ The [`app` README](https://github.com/social-production/app#readme) covers setup
 
 ## Roadmap
 
-1. **Web prototype** *(done)*. A conventional backend and PWA that tested the social mechanics: facilitation only, no asset holding.
-2. **Peer-to-peer platform** *(now)*. The same features rebuilt on Holochain, live on a test network with a seed node, browser access through gateways and a desktop app.
-3. **Seedless network.** Desktops, small servers and phones carry the network themselves, so it keeps running without any one server ([plan](https://github.com/social-production/app/blob/main/docs/plans/SEEDLESS.md)).
-4. **Legal entity and funding.** A non-profit foundation, community funding, and coordination of collectively owned physical assets.
-5. **Full model.** Shutdown-resistant infrastructure and non-market coordination at scale.
+1. **Web prototype** *(done)*. A conventional backend and app that tested the social mechanics.
+2. **Peer-to-peer platform** *(now)*. The same features rebuilt on Holochain, on a test network
+   with a seed node, browser access through gateways, and desktop and phone apps.
+3. **Launch.** A fresh network once the phone apps are in the stores ([plan](https://github.com/social-production/app/blob/main/docs/plans/LAUNCH.md)).
+4. **Seedless network.** Desktops, small servers and phones carry the network themselves, so it
+   keeps running without any one server ([plan](https://github.com/social-production/app/blob/main/docs/plans/SEEDLESS.md)).
+5. **Holding bodies and funding.** Legal bodies that hold the Commons, and community funding.
 
 ## Get involved
 
